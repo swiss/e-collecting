@@ -11,7 +11,7 @@ Il existe une interdépendance fonctionnelle avec le [paramètre 5 - Affichage d
 Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre ([NEU Parameter N-17 - Zugriffsform für Transparenzdaten](https://github.com/swiss/e-collecting/issues/32)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
 
-**La discussion à ce sujet a lieu [ici]().**
+**La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/53).**
 
 
 ```mermaid
@@ -63,7 +63,7 @@ Es besteht eine funktionale Abhängigkeit zu [Parameter 5 - Anzeige der Anzahl b
 
 Die Fragen in diesem Parameter wurden auch in einem alternativen Parameter-Vorschlag ([NEU Parameter N-17 - Zugriffsform für Transparenzdaten](https://github.com/swiss/e-collecting/issues/32)) eingebracht. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
 
-**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/49) statt.**
+**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/53) statt.**
 
 
 ```mermaid
