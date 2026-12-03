@@ -1,6 +1,14 @@
 _[Deutsche Version](#d-0)_
 
-## Boîte morphologique : Paramètre 21 - 
+## Boîte morphologique : Paramètre 21 - Format de publication de l’état de la récolte
+
+La récolte électronique de déclarations de soutien permet d’obtenir une vue d’ensemble quasiment en temps réel des signatures récoltées et attestées. Si ces données sont publiées, la question se pose de savoir sous quelle forme et par quels canaux d’accès elles sont mises à la disposition du public.
+
+La forme de la publication influe sur la manière dont les données peuvent être utilisées et traitées. Alors qu’une présentation intégrée à l’interface utilisateur du système de récolte électronique sert en premier lieu à informer, des données structurées et lisibles par machine permettent des utilisations plus poussées. Les comités et les autres acteurs qui récoltent des signatures, les milieux de la recherche et le public intéressé peuvent par exemple réaliser leurs propres analyses et visualisations ou intégrer les données dans d’autres applications. Un accès par une interface de programmation (API) ouverte permet en outre d’accéder aux données de manière automatisée et de les intégrer dans d’autres systèmes.
+
+Il existe une interdépendance fonctionnelle avec le [paramètre 5 - Affichage du nombre de signatures recueillies à ce jour](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-5.md). Selon la variante retenue pour ce paramètre, il faudra renoncer à une publication.
+
+Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre ([NEU Parameter N-17 - Zugriffsform für Transparenzdaten](https://github.com/swiss/e-collecting/issues/32)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
 
 **La discussion à ce sujet a lieu [ici]().**
@@ -9,76 +17,39 @@ _[Deutsche Version](#d-0)_
 ```mermaid
 block
   block
-    columns 5
+    columns 4
     t1["Paramètres"]
-    t2["Variantes"]:4
-    d["Paramètre 17
-    Émission d’une
-    confirmation de
-    réception de 
-    l’attestation de
-    soutien"]
+    t2["Variantes"]:3
+    d["Paramètre 21
+    Format de publication de
+    l’état de la récolte"]
     a1["Variante 1:
-    Le système de ré-
-    colte électronique
-    n’émet aucune con-
-    firmation de ré-
-    ception de 
-    l’attestation de
-    soutien déposée."]
+    Les données sont publiées
+    exclusivement sur l’interface
+    utilisateur du système de récolte
+    électronique et ne peuvent pas
+    être exportées."]
     a2["Variante 2:
-    La réception de
-    l’attestation de
-    soutien est 
-    confirmée 
-    immédiatement 
-    après son dépôt
-    sur l’interface
-    utilisateur du 
-    système de récolte
-    électronique. La
-    confirmation ne 
-    peut pas être 
-    enregistrée 
-    séparément."]
+    Les données peuvent être exportées,
+    pour chaque objet soumis au vote
+    populaire, depuis le système de
+    récolte électronique sous une
+    forme structurée et lisible
+    par machine (p. ex. au format CSV,
+    XML ou JSON)."]
     a3["Variante 3:
-    Le système de 
-    récolte électro-
-    nique émet une 
-    confirmation de 
-    réception 
-    électronique 
-    pouvant être en-
-    registrée et 
-    comportant un 
-    identifiant de 
-    suivi (tracker ID)
-    anonyme. Cette 
-    confirmation peut
-    être conservée en
-    dehors du système 
-    pendant une durée 
-    librement choisie.
-    Une éventuelle cer-
-    tification 
-    ultérieure est 
-    affichée sur l’inter-
-    face utilisateur. 
-    Les identifiants de
-    suivi publiés per-
-    mettent de vérifier
-    si l’attestation de
-    soutien a été prise
-    en compte lors du
-    décompte."]
-    a4["&nbsp;"]
+    Les données sont accessibles
+    au moyen d’une interface de
+    programmation (API) ouverte
+    et librement utilisable, par
+    exemple via lindas.admin.ch ou
+    un système apparenté."]
     style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
     style a2 fill:#cdedff,stroke-width:0px
     style a3 fill:#cdedff,stroke-width:0px
-    style a4 fill:#cdedff,stroke-width:0px
   end
 ```
 
