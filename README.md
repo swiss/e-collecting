@@ -5,7 +5,8 @@ _[Deutsche Version](#d0-0)_
 **Table des matières**
 
 * [Introduction à la platforme](#f1-0)
-* [Actualités- 🗨️ Les discussions en cours 🗨️](#f2-0)
+* [Actualités](#f2-0)
+* [Les discussions en cours](#f3-0)
 * [Documentation](#f5-0)
   * [Document du processus participatif à l’E-Collecting](#f5-1)
   * [Autres documents sur l’E-Collecting](#f5-2)
@@ -27,7 +28,16 @@ La présentation de la plateforme dans le navigateur diffère des normes habitue
 La Chancellerie fédérale informe régulièrement quelles sont les nouveautés relatives au processus participatif dans sa newsletter E-Collecting. [Inscription](https://www.bk.admin.ch/fr/inscription-a-la-newsletter) / [Archive](https://github.com/swiss/e-collecting/tree/main/docs/newsletters)
 
 
-## <a name="f2-0">Actualités- 🗨️ Les discussions en cours 🗨️</a>
+## <a name="f2-0">Actualités</a>
+
+Le 26 novembre 2026, le chancelier fédéral Viktor Rossi a décidé de donner son feu vert pour la « phase de conception »à compter du 1er janvier 2027. Le système de récolte électronique de signatures doit présenter une architecture de base à faible consommation de données, pouvoir être mis en œuvre aux trois niveaux fédéraux et être développé et exploité par la Confédération. Cette décision s’appuie sur les analyses menées jusqu’à présent en concertation avec les cantons et les communes, ainsi que sur le dialogue mené dans le cadre du processus participatif. Les conditions-cadres techniques et organisationnelles essentielles à la poursuite de l’élaboration de la récolte électronique de signatures pendant la phase de conception ont ainsi été définies.
+
+Avant que le développement proprement dit du système ne commence, une phase de conception de neuf mois (jusqu’au 30 septembre 2027) permettra de recenser les exigences relatives à la solution et aux processus opérationnels, ainsi que de clarifier les questions de gouvernance. À cette fin, les besoins des différents groupes d’acteurs seront recensés de manière ciblée. Sur la base de ces travaux, les bases légales nécessaires seront notamment élaborées et soumises à la procédure de consultation.
+
+Des « mock-ups » et des prototypes serviront de base à l’élaboration de la solution pendant la phase de conception. Ils serviront notamment de support à des discussions approfondies et à des clarifications avec les parties prenantes et les milieux intéressés.
+
+
+## <a name="f3-0">Les discussions en cours</a>
 
 
 La Chancellerie fédérale a publié 15 paramètres de discussion entre mai 2025 et octobre 2026. Seuls quelques paramètres font apparaître une préférence claire pour une valeur spécifique. Les différents arguments mettent en évidence des conflits d’intérêts qui doivent être mis en balance. Les synthèses des discussions ont été publiées [ici](https://github.com/swiss/e-collecting/blob/main/docs/summaries/second-summary-online-dialogue-parameters-1-13.md) et les débats correspondants sont désormais clôturés.
