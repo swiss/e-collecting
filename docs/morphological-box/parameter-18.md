@@ -111,7 +111,7 @@ Die Fragen in diesem Parameter wurden auch in einem alternativen Parameter-Vorsc
 ```mermaid
 block
   block
-    columns 5
+    columns 3
     t1["Parameter"]
     t2["Ausprägungen"]:2
     d["Parameter 18
