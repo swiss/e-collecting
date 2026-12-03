@@ -10,7 +10,7 @@ La question se pose dès lors de savoir si et, le cas échéant, comment l’arr
 
 Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre (voir [NEU Parameter N-23-1 - Aussetzung von digitalen Sammelbögen](https://github.com/swiss/e-collecting/issues/39)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
-**La discussion à ce sujet a lieu [ici]().**
+**La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/50).**
 
 
 ```mermaid
@@ -58,7 +58,7 @@ Es besteht eine funktionale Anhängigkeit zu [Parameter 4-Zuordnung von Unterst�
 
 Die Fragen in diesem Parameter wurden auch in einem alternativen Parameter-Vorschlag (siehe [NEU Parameter N-23-1-Aussetzung von digitalen Sammelbögen](https://github.com/swiss/e-collecting/issues/39) eingebracht. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
 
-**Die Diskussion hiezu findet [hier]() statt.**
+**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/50) statt.**
 
 
 ```mermaid
