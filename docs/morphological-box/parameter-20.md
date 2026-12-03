@@ -23,7 +23,7 @@ block
   block
     columns 3
     t1["Paramètres"]
-    t2["Variantes"]:3
+    t2["Variantes"]2
     d["Paramètre 20
     Évolution dans le temps de
     l'état de la récolte"]
@@ -78,7 +78,7 @@ block
     a2["Ausprägung 2:
     Der Sammelstand wird in seinem
     zeitlichen Verlauf publiziert."]
-   style t1 fill:#a8d5ff,stroke-width:0px
+    style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
