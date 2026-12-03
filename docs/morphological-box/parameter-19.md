@@ -1,8 +1,11 @@
 _[Deutsche Version](#d-0)_
 
-## Boîte morphologique : Paramètre 19 - 
+## Boîte morphologique : Paramètre 19 - Canal de signalement d’éventuelles irrégularités lors de la récolte de signatures dans le système de récolte électronique
 
+Dans le cas des récoltes de signatures sur papier, les communes et les cantons ainsi que les particuliers et les organisations (p. ex. les comités) peuvent aujourd’hui signaler d’éventuelles irrégularités au moyen d’une [plateforme de signalement](https://forms.admin.ch/projects/3384ab12-3b91-4cc7-8590-ce7e665bb7d4/forms/1fea3086-c2b0-46d2-a5ea-cce8e54399d2/view) disponible sur le site Internet de la Chancellerie fédérale. Celle-ci peut ainsi identifier à un stade précoce des schémas et des tendances et prendre les mesures appropriées (p. ex. sensibilisation des comités ou contrôles ciblés supplémentaires lors du décompte). Les cas suspects sont en outre intégrés aux plaintes pénales déposées par la Chancellerie fédérale..
 
+Avec la récolte électronique de signatures, la question se pose de savoir s’il convient de prévoir en plus une fonction de signalement intégrée directement dans le système de récolte électronique. D’éventuelles irrégularités survenant dans le cadre de l’utilisation du système ou du déroulement d’une récolte électronique de signatures pourraient ainsi être signalées à la Chancellerie fédérale directement depuis le système. Il convient de déterminer si et dans quelle mesure une telle fonction apporterait une plus-value par rapport aux canaux de signalement existants.
+Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre (voir [NEU Parameter N-21-1 - Meldekanal für Integrität der Unterschriftensammlung](https://github.com/swiss/e-collecting/issues/36). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
 **La discussion à ce sujet a lieu [ici]().**
 
@@ -10,76 +13,43 @@ _[Deutsche Version](#d-0)_
 ```mermaid
 block
   block
-    columns 5
+    columns 4
     t1["Paramètres"]
-    t2["Variantes"]:4
-    d["Paramètre 17
-    Émission d’une
-    confirmation de
-    réception de 
-    l’attestation de
-    soutien"]
+    t2["Variantes"]:3
+    d["Paramètre 19
+    Canal de signalement d’éventuelles
+    irrégularités lors de la récolte
+    de signatures dans le système
+    de récolte électronique"]
     a1["Variante 1:
-    Le système de ré-
-    colte électronique
-    n’émet aucune con-
-    firmation de ré-
-    ception de 
-    l’attestation de
-    soutien déposée."]
+    Aucune fonction de signalement
+    supplémentaire n’est mise à disposition
+    dans le système de récolte électronique.
+    Les signalements s’effectuent au moyen
+    de la plateforme de signalement existante
+    de la Chancellerie fédérale."]
     a2["Variante 2:
-    La réception de
-    l’attestation de
-    soutien est 
-    confirmée 
-    immédiatement 
-    après son dépôt
-    sur l’interface
-    utilisateur du 
-    système de récolte
-    électronique. La
-    confirmation ne 
-    peut pas être 
-    enregistrée 
-    séparément."]
+    Le système de récolte électronique contient
+    un lien vers la plateforme de signalement,
+    disponible sur le site Internet de la
+    Chancellerie fédérale. Les signalements
+    s’effectuent uniquement au moyen de la
+    plateforme existante ; aucune fonction
+    de signalement supplémentaire n’est introduite."]
     a3["Variante 3:
-    Le système de 
-    récolte électro-
-    nique émet une 
-    confirmation de 
-    réception 
-    électronique 
-    pouvant être en-
-    registrée et 
-    comportant un 
-    identifiant de 
-    suivi (tracker ID)
-    anonyme. Cette 
-    confirmation peut
-    être conservée en
-    dehors du système 
-    pendant une durée 
-    librement choisie.
-    Une éventuelle cer-
-    tification 
-    ultérieure est 
-    affichée sur l’inter-
-    face utilisateur. 
-    Les identifiants de
-    suivi publiés per-
-    mettent de vérifier
-    si l’attestation de
-    soutien a été prise
-    en compte lors du
-    décompte."]
-    a4["&nbsp;"]
+    Le système de récolte électronique met à disposition
+    une fonction de signalement supplémentaire qui
+    lui est propre et qui permet de signaler
+    d’éventuelles irrégularités à la Chancellerie
+    fédérale directement depuis le système. Cette
+    fonction coexiste avec la plateforme de signalement
+    hébergée sur le site Internet de la Chancellerie fédérale."]
     style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
     style a2 fill:#cdedff,stroke-width:0px
     style a3 fill:#cdedff,stroke-width:0px
-    style a4 fill:#cdedff,stroke-width:0px
   end
 ```
 
