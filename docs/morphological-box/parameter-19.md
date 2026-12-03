@@ -7,7 +7,7 @@ Dans le cas des récoltes de signatures sur papier, les communes et les cantons 
 Avec la récolte électronique de signatures, la question se pose de savoir s’il convient de prévoir en plus une fonction de signalement intégrée directement dans le système de récolte électronique. D’éventuelles irrégularités survenant dans le cadre de l’utilisation du système ou du déroulement d’une récolte électronique de signatures pourraient ainsi être signalées à la Chancellerie fédérale directement depuis le système. Il convient de déterminer si et dans quelle mesure une telle fonction apporterait une plus-value par rapport aux canaux de signalement existants.
 Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre (voir [NEU Parameter N-21-1 - Meldekanal für Integrität der Unterschriftensammlung](https://github.com/swiss/e-collecting/issues/36). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
-**La discussion à ce sujet a lieu [ici]().**
+**La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/51).**
 
 
 ```mermaid
@@ -61,7 +61,7 @@ Bei E-Collecting stellt sich die Frage, ob zusätzlich eine direkt in das E-Coll
 
 Die Fragen in diesem Parameter wurden auch in einem alternativen Parameter-Vorschlag (siehe [Parameter N-21-1-Meldekanal für Integrität der Unterschriftensammlung](https://github.com/swiss/e-collecting/issues/36) eingebracht. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
 
-**Die Diskussion hiezu findet [hier]() statt.**
+**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/51) statt.**
 
 
 ```mermaid
