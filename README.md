@@ -106,7 +106,8 @@ Consultez les archives du newsletter E-Collecting [ici](https://github.com/swiss
 **Inhaltsverzeichnis**
 
 * [Einführung zur Plattform](#d1-0)
-* [Aktuell - 🗨️ Laufende Diskussionen 🗨️](#d2-0)
+* [Aktuell](#d2-0)
+* [Laufende Diskussionen](#d3-0)
 * [Dokumente](#d5-0)
   * [Dokumente des partizipativen Prozesses E-Collecting](#d5-1)
   * [Weitere Dokumente zu E-Collecting](#d5-2)
@@ -133,13 +134,20 @@ deshalb eine separate [Anleitung zur Verfügung](docs/admin/github-tutorial.md).
 Die Bundeskanzlei informiert mit ihrem E-Collecting Newsletter regelmässig über Neuigkeiten zum partizipativen Prozess. [Registration](https://www.bk.admin.ch/bk/de/home/politische-rechte/e-collecting/newsletter.html)
 
 
-## <a name="d2-0">Aktuell</a> - 🗨️ Laufende Diskussionen 🗨️
+## <a name="d2-0">Aktuell</a>
+
+Am 26. November 2026 hat Bundeskanzler Viktor Rossi die Freigabe für die Phase «Konzept» per 1. Januar 2027 beschlossen. Das E-Collecting-System soll eine datensparsame Grundarchitektur aufweisen, auf allen drei föderalen Ebenen eingesetzt werden können sowie durch den Bund entwickelt und betrieben werden. Grundlage für den Beschluss waren die bisherigen Abklärungen in Absprache mit Kantonen und Gemeinden sowie der Dialog im Rahmen des partizipativen Prozesses. Damit sind zentrale technische und organisatorische Rahmenbedingungen für die weitere Ausarbeitung von E-Collecting während der Konzeptphase festgelegt worden.
+
+Bevor die eigentliche Systementwicklung beginnt, werden in einer neunmonatigen Konzeptphase (bis 30. September 2027) die Anforderungen an die Lösung und die betrieblichen Abläufe erhoben sowie Gouvernanzfragen geklärt. Dahingehend werden die Bedürfnisse der verschiedenen Akteursgruppen gezielt erhoben. Gestützt auf diese Arbeiten werden insbesondere auch die rechtlichen Grundlagen auf Verordnungsebene erarbeitet und in die Vernehmlassung geschickt.
+
+Als Grundlage für die Erarbeitung der Lösung werden während der Konzeptphase Mock-ups und Prototypen dienen. Sie dienen namentlich auch als Grundlage für vertiefte Gespräche und Abklärungen mit den Anspruchsgruppen und interessierten Kreisen.
+
+
+## <a name="d3-0">Laufende Diskussionen</a>
 
 Die Bundeskanzlei hat zwischen Mai 2025 und Oktober 2026 insgesamt 15 Parameter zur Diskussuion veröffentlicht. Nur bei wenigen Parametern ist eine eindeutige Präferenz für eine spezifische Ausprägung erkennbar. Die verschiedenen Argumente machen Interessenskonflikte transparent, die miteinander abgewogen werden müssen. Die Zusammenfassungen der Diskussionen wurden [hier](https://github.com/swiss/e-collecting/blob/main/docs/summaries/second-summary-online-dialogue-parameters-1-13.md#d-0) veröffentlicht und sind abgeschlossen.
 
 Im September wurden auf der Dialog-Plattform mehrere neue Parameter vorgeschlagen. Wie an der sechsten Online-Veranstaltung angekündigt, werden diese von der Bundeskanzlei gesichtet, angepasst und schrittweise zur Diskussion publiziert. Wir laden Sie herzlich sich ein, sich an den laufenden Diskussionen aktiv zu beteiligen. 
-
-**Der Anfang Oktober kommunizierte Zeitplan sieht einen Entscheid zur E-Collecting Architekturgrundvariante Ende November vor. Die Bundeskanzlei sieht sich nach wie vor auf Kurs, diesen Entscheid wie geplant fällen zu können. Sie wird ihn in der ersten Hälfte Dezember kommunizieren.**
 
 Parameter in laufender Diskussion:
 
