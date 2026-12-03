@@ -43,6 +43,10 @@ Paramètres en discussion :
 * [15 - Limitation proportionnelle des signatures récoltées par voie numérique](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-15.md)
 * [16 - Arrêt d’une récolte de signature](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-16.md)
 * [17 - Émission d’une confirmation de réception de l’attestation de soutien](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-17.md)
+* [18 - Désactivation de feuilles de signatures numériques pour les référendums facultatifs](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-18.md)
+* [19 - Canal de signalement d’éventuelles irrégularités lors de la récolte de signatures dans le système de récolte électronique](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-19.md)
+* [20 - Évolution dans le temps de l'état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md)
+* [21 - Format de publication de l’état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md)
 
 Le paramètre 13 de l'architecture de base est accompagné d'un [document séparé](https://github.com/swiss/e-collecting/raw/refs/heads/main/docs/morphological-box/parameter-13-base-architecture-working-document-FR.pdf).
 
@@ -144,6 +148,10 @@ Parameter in laufender Diskussion:
 * [15 - Anteilsmässige Beschränkung digital gesammelter Unterschriften](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-15.md?#d-0)
 * [16 - Abbruch der Unterschriftensammlung](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-16.md?#d-0)
 * [17 - Ausstellung einer Empfangsbestätigung der Untertstützungsbekundung](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-17.md?#d-0)
+* [18 - Deaktivierung digitaler Sammelbögen bei fakultativen Referenden](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-18.md?#d-0)
+* [19 - Meldekanal für mögliche Unregelmässigkeiten bei der Unterschriftensammlung im E-Collecting-System](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-19.md?#d-0)
+* [20 - Zeitlicher Verlauf des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md?#d-0)
+* [21 - Ausstellung einer Empfangsbestätigung der Untertstützungsbekundung](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md?#d-0)
 
 Der Parameter 13 zur Grundarchitektur wird von einem [separaten Dokument](https://github.com/swiss/e-collecting/raw/refs/heads/main/docs/morphological-box/parameter-13-base-architecture-working-document-DE.pdf) begleitet.
 
