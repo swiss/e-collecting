@@ -1,6 +1,19 @@
 _[Deutsche Version](#d-0)_
 
-## Boîte morphologique : Paramètre 20 - 
+## Boîte morphologique : Paramètre 20 - Évolution dans le temps de l'état de la récolte
+
+La récolte numérique des déclarations de soutien permet d'obtenir un aperçu en temps réel des signatures récoltées et certifiées.
+
+Par « évolution dans le temps », nous entendons que non seulement l’état actuel de la récolte est publié, mais aussi que les états antérieurs sont conservés et restent consultables. Cela permet de retracer l’évolution du nombre de signatures récoltées et certifiées au fur et à mesure de la campagne. Les données publiées ne reflètent donc pas seulement l’état actuel, mais permettent également une analyse rétrospective du déroulement de la campagne.
+
+Une telle publication peut présenter un intérêt pour les comités et les autres acteurs impliqués dans la récolte, pour la recherche ainsi que pour le public intéressé, car elle permet, par exemple, de tirer des conclusions sur l’évolution dans le temps d’une campagne de récolte.
+
+Ce paramètre vise à préciser si les données relatives à l’état d’avancement de la récolte sont publiées au fil du temps, ou si seul l’état actuel d’une récolte de signatures est publié à chaque fois.
+
+Il existe une dépendance fonctionnelle avec le [paramètre 5 – Affichage du nombre de signatures récoltées à ce jour](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-5.md). Selon la valeur choisie pour ce paramètre, il faudra renoncer à toute publication.
+
+La question soulevée par ce paramètre a également été abordée dans une proposition de paramètre alternative ([NEU Parameter N-16 - Historisierung des Sammelstands](https://github.com/swiss/e-collecting/issues/31)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
+
 
 **La discussion à ce sujet a lieu [ici]().**
 
@@ -8,76 +21,25 @@ _[Deutsche Version](#d-0)_
 ```mermaid
 block
   block
-    columns 5
+    columns 3
     t1["Paramètres"]
-    t2["Variantes"]:4
-    d["Paramètre 17
-    Émission d’une
-    confirmation de
-    réception de 
-    l’attestation de
-    soutien"]
+    t2["Variantes"]:3
+    d["Paramètre 20
+    Évolution dans le temps de
+    l'état de la récolte"]
     a1["Variante 1:
-    Le système de ré-
-    colte électronique
-    n’émet aucune con-
-    firmation de ré-
-    ception de 
-    l’attestation de
-    soutien déposée."]
+    Seul l'état actuel de la
+    récolte est publié. Il n'y
+    a pas de représentation
+    de l'évolution dans le temps"]
     a2["Variante 2:
-    La réception de
-    l’attestation de
-    soutien est 
-    confirmée 
-    immédiatement 
-    après son dépôt
-    sur l’interface
-    utilisateur du 
-    système de récolte
-    électronique. La
-    confirmation ne 
-    peut pas être 
-    enregistrée 
-    séparément."]
-    a3["Variante 3:
-    Le système de 
-    récolte électro-
-    nique émet une 
-    confirmation de 
-    réception 
-    électronique 
-    pouvant être en-
-    registrée et 
-    comportant un 
-    identifiant de 
-    suivi (tracker ID)
-    anonyme. Cette 
-    confirmation peut
-    être conservée en
-    dehors du système 
-    pendant une durée 
-    librement choisie.
-    Une éventuelle cer-
-    tification 
-    ultérieure est 
-    affichée sur l’inter-
-    face utilisateur. 
-    Les identifiants de
-    suivi publiés per-
-    mettent de vérifier
-    si l’attestation de
-    soutien a été prise
-    en compte lors du
-    décompte."]
-    a4["&nbsp;"]
+    L'état global est publié
+    avec son évolution dans le temps."]
     style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
     style a2 fill:#cdedff,stroke-width:0px
-    style a3 fill:#cdedff,stroke-width:0px
-    style a4 fill:#cdedff,stroke-width:0px
   end
 ```
 
