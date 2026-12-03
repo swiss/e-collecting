@@ -131,7 +131,7 @@ block
     Sammelbogens während der Sammelfrist
     ist möglich. Bereits geleistete Unterschriften
     sind davon nicht betroffen."]
-   style t1 fill:#a8d5ff,stroke-width:0px
+    style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
