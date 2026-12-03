@@ -44,8 +44,6 @@ La Chancellerie fédérale a publié 15 paramètres de discussion entre mai 2025
 
 En septembre, plusieurs nouveaux paramètres ont été proposés sur la plateforme de dialogue. Comme annoncé lors de la sixième manifestation en ligne, ceux-ci sont examinés et adaptés par la Chancellerie fédérale avant d’être publiés progressivement pour discussion. Nous vous invitons cordialement à participer activement aux débats en cours.
 
-**Le calendrier communiqué début octobre prévoit qu'une décision concernant la variante de base de l'architecture d'E-Collecting soit prise fin novembre. La Chancellerie fédérale estime toujours être en bonne voie pour prendre cette décision comme prévu. Elle la communiquera au cours de la première quinzaine de décembre.**
-
 Paramètres en discussion :
 
 * [13 - Architecture de base](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-13.md)
