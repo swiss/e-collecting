@@ -81,18 +81,22 @@ block
     Die Daten werden ausschliesslich
     auf der Benutzeroberfläche des
     E-Collecting-Systems publiziert
-    und können nicht exportiert werden."]
+    und können nicht exportiert
+    werden."]
     a2["Ausprägung 2:
-    Die Daten können pro Volksbegehren
-    über das E-Collecting-System in
-    strukturierter, maschinenlesbarer Form
-    (z.B. CSV-, XML- oder JSON-Format)
-    exportiert werden."]
+    Die Daten können pro Volksbe-
+    gehren über das E-Collecting-
+    System in strukturierter, 
+    maschinenlesbarer Form
+    (z.B. CSV-, XML- oder JSON-
+    Format) exportiert werden."]
     a3["Ausprägung 3:
-    Die Daten sind über eine offene und
-    frei nutzbare Programmierschnittstelle (API)
-    zugänglich, beispielsweise über
-    lindas.admin.ch oder ein verwandtes System."]
+    Die Daten sind über eine offene
+    und frei nutzbare Programmier-
+    schnittstelle (API) zugänglich,
+    beispielsweise über 
+    lindas.admin.ch oder ein 
+    verwandtes System."]
     style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
