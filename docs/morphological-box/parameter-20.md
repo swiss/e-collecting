@@ -93,7 +93,7 @@ Der Parameter soll klären, ob Daten zum Sammelstand in ihrem zeitlichen Verlauf
 
 Es besteht eine funktionale Abhängigkeit zu [Parameter 5 - Anzeige der Anzahl bisher gesammelter Unterschriften](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-5.md). Je nach gewählter Ausprägung dieses Parameters wird von einer Publikation abzusehen sein.
 
-Die Frage in diesem Parameter wurde auch in einem alternativen Parameter-Vorschlag ([NEU Parameter N-16 - Historisierung des Sammelstands](https://github.com/swiss/e-collecting/issues/31)) thematisiert. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
+Die Frage in diesem Parameter wurde auch in einem alternativen Parameter-Vorschlag ([NEU Parameter N-16 - Historisierung des Sammelstands](https://github.com/swiss/e-collecting/issues/31)) eingebracht. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
 
 **Die Diskussion hiezu findet [hier]() statt.**
 
