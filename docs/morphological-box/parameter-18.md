@@ -2,82 +2,47 @@ _[Deutsche Version](#d-0)_
 
 ## Boîte morphologique : Paramètre 18 - Désactivation de feuilles de signatures numériques pour les référendums facultatifs
 
+Dans le cadre des référendums facultatifs, différents acteurs peuvent participer à la récolte de signatures indépendamment les uns des autres. Ils déposent les signatures qu’ils ont recueillies dans le délai imparti pour la récolte des signatures (ci-après « délai de récolte »).
+
+Contrairement aux initiatives populaires, pour lesquelles un comité d’initiative peut suspendre ou arrêter la récolte de signatures dans son ensemble (voir [paramètre 16 – Arrêt d’une récolte de signature](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-16.md)), il n’existe pas, dans le cas des demandes de référendum, d’acteur unique qui puisse mettre fin à l’ensemble du processus de récolte pour tous les participants. Chacun des acteurs qui récoltent des signatures peut en revanche décider de cesser sa propre récolte. Le délai référendaire continue néanmoins de courir, de même que la récolte de signatures menée par les autres organisations de récolte ou par des particuliers.
+
+La question se pose dès lors de savoir si et, le cas échéant, comment l’arrêtde la récolte par certains acteurs doit être représenté dans le système de récolte électronique. Il s’agit notamment de déterminer si des feuilles de signatures numériques vides peuvent être désactivées individuellement et qui est habilité à procéder à cette désactivation. Les signatures déjà apposées ne seraient pas concernées.
+
+Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre (voir [NEU Parameter N-23-1 - Aussetzung von digitalen Sammelbögen](https://github.com/swiss/e-collecting/issues/39)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
+
 **La discussion à ce sujet a lieu [ici]().**
 
 
 ```mermaid
 block
   block
-    columns 5
+    columns 3
     t1["Paramètres"]
-    t2["Variantes"]:4
-    d["Paramètre 17
-    Émission d’une
-    confirmation de
-    réception de 
-    l’attestation de
-    soutien"]
+    t2["Variantes"]:2
+    d["Paramètre 18
+    Désactivation de feuilles
+    de signatures numériques
+    pour les référendums facultatifs"]
     a1["Variante 1:
-    Le système de ré-
-    colte électronique
-    n’émet aucune con-
-    firmation de ré-
-    ception de 
-    l’attestation de
-    soutien déposée."]
+    Pas de possibilité de désactivation :
+    Il n’est pas possible de désactiver
+    une feuille de signatures numérique
+    pendant le délai de récolte. Les
+    feuilles de signatures numériques
+    restent actives jusqu’à l’expiration
+    du délai de récolte."]
     a2["Variante 2:
-    La réception de
-    l’attestation de
-    soutien est 
-    confirmée 
-    immédiatement 
-    après son dépôt
-    sur l’interface
-    utilisateur du 
-    système de récolte
-    électronique. La
-    confirmation ne 
-    peut pas être 
-    enregistrée 
-    séparément."]
-    a3["Variante 3:
-    Le système de 
-    récolte électro-
-    nique émet une 
-    confirmation de 
-    réception 
-    électronique 
-    pouvant être en-
-    registrée et 
-    comportant un 
-    identifiant de 
-    suivi (tracker ID)
-    anonyme. Cette 
-    confirmation peut
-    être conservée en
-    dehors du système 
-    pendant une durée 
-    librement choisie.
-    Une éventuelle cer-
-    tification 
-    ultérieure est 
-    affichée sur l’inter-
-    face utilisateur. 
-    Les identifiants de
-    suivi publiés per-
-    mettent de vérifier
-    si l’attestation de
-    soutien a été prise
-    en compte lors du
-    décompte."]
-    a4["&nbsp;"]
+    Possibilité de désactivation :
+    Il est possible de désactiver
+    une feuille de signatures numérique
+    pendant le délai de récolte. Les
+    signatures déjà apposées ne sont
+    pas concernées."]
     style t1 fill:#a8d5ff,stroke-width:0px
     style t2 fill:#a8d5ff,stroke-width:0px
     style d fill:#a8d5ff,stroke-width:0px,text-valign:top
     style a1 fill:#cdedff,stroke-width:0px
     style a2 fill:#cdedff,stroke-width:0px
-    style a3 fill:#cdedff,stroke-width:0px
-    style a4 fill:#cdedff,stroke-width:0px
   end
 ```
 
