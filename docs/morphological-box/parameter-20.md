@@ -23,7 +23,7 @@ block
   block
     columns 3
     t1["Paramètres"]
-    t2["Variantes"]2
+    t2["Variantes"]:2
     d["Paramètre 20
     Évolution dans le temps de
     l'état de la récolte"]
