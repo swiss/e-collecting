@@ -53,7 +53,7 @@ block
   end
 ```
 
-## <a name="d-0"> Morphologischer Kasten: Parameter 21 - Ausstellung einer Empfangsbestätigung der Untertstützungsbekundung 
+## <a name="d-0"> Morphologischer Kasten: Parameter 21 - Format der Publikation des Sammelstands
 
 Die digitale Sammlung von Unterstützungsbekundungen ermöglicht es, einen zeitnahen Überblick über die gesammelten und bescheinigten Unterschriften zu erhalten. Werden diese Daten publiziert, stellt sich die Frage, in welcher Form und über welche Zugangswege sie der Öffentlichkeit zur Verfügung gestellt werden.
 
