@@ -8,7 +8,7 @@ La forme de la publication influe sur la manière dont les données peuvent êtr
 
 Il existe une interdépendance fonctionnelle avec le [paramètre 5 - Affichage du nombre de signatures recueillies à ce jour](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-5.md). Selon la variante retenue pour ce paramètre, il faudra renoncer à une publication.
 
-Les questions abordées dans ce paramètre ont également été traitées dans unSehr gute aktive Kenntnisse einer zweiten und dritten Amtssprache sowie des Englischen.e proposition alternative de paramètre ([NEU Parameter N-17 - Zugriffsform für Transparenzdaten](https://github.com/swiss/e-collecting/issues/32)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
+Les questions abordées dans ce paramètre ont également été traitées dans une proposition alternative de paramètre ([NEU Parameter N-17 - Zugriffsform für Transparenzdaten](https://github.com/swiss/e-collecting/issues/32)). La Chancellerie fédérale a adapté et complété cette proposition pour la présente publication.
 
 
 **La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/53).**
