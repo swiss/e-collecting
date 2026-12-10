@@ -56,8 +56,6 @@ Paramètres en discussion :
 * [20 - Évolution dans le temps de l'état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md)
 * [21 - Format de publication de l’état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md)
 
-Le paramètre 13 de l'architecture de base est accompagné d'un [document séparé](https://github.com/swiss/e-collecting/raw/refs/heads/main/docs/morphological-box/parameter-13-base-architecture-working-document-FR.pdf).
-
 Paramètres avec discussion clôturée :
 
 * [1.1 - Saisie des signatures sur papier dans le système E-Collecting](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-1-1.md)
@@ -168,8 +166,6 @@ Parameter in laufender Diskussion:
 * [19 - Meldekanal für mögliche Unregelmässigkeiten bei der Unterschriftensammlung im E-Collecting-System](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-19.md?#d-0)
 * [20 - Zeitlicher Verlauf des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md?#d-0)
 * [21 - Format der Publikation des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md?#d-0)
-
-Der Parameter 13 zur Grundarchitektur wird von einem [separaten Dokument](https://github.com/swiss/e-collecting/raw/refs/heads/main/docs/morphological-box/parameter-13-base-architecture-working-document-DE.pdf) begleitet.
 
 Parameter mit abgeschlossener Diskussion:
 
