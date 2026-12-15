@@ -57,7 +57,7 @@ Für die wissenschaftliche Auswertung des E-Collecting-Versuchsbetriebs könnten
 
 Auch für die Komitees können zusätzliche Informationen über die Personen, die ihre Volksbegehren unterstützen, von Interesse sein. Teilweise beschaffen sie sich solche Informationen bereits heute, indem sie beispielsweise auf den von ihnen genutzten Sammelplattformen zusätzliche Angaben abfragen. Werden durch das E-Collecting-System keine oder nur wenige zusätzliche Angaben erhoben und den Komitees zur Verfügung gestellt, könnten diese ein Interesse daran haben, entsprechende Informationen separat und gegebenenfalls nachgelagert zu erheben.
 
-Würden in Zukunft zusätzliche Daten durch das E-Collecting-System erhoben, müsste dies so geschehen, dass das Stimmgeheimnis durch die Erhebung und Publikation nicht verletzt wird. Diese Frage wird in Parameter 20 – Zeitlicher Verlauf des Sammelstands und Parameter 23 – Stimmgeheimnis und Publikation der Zahlen der Unterstützungsbekundungen behandelt.
+Würden in Zukunft zusätzliche Daten durch das E-Collecting-System erhoben, müsste dies so geschehen, dass das Stimmgeheimnis durch die Erhebung und Publikation nicht verletzt wird. Diese Frage wird in Parameter 20 – [Zeitlicher Verlauf des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md#d-0) und Parameter 23 – [Stimmgeheimnis und Publikation der Zahlen der Unterstützungsbekundungen](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-23.md#d-0) behandelt.
 
 Bei den Ausprägungen 2 und 3 wird vorausgesetzt, dass die zusätzlich erhobenen Informationen auch veröffentlicht werden. Damit soll sichergestellt werden, dass die Informationen allen interessierten Kreisen gleichermassen zur Verfügung stehen.
 
