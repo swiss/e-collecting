@@ -12,7 +12,7 @@ Si, à l’avenir, des données supplémentaires devaient être collectées par 
 
 Dans les variantes 2 et 3, il est supposé que les informations supplémentaires collectées soient également publiées. Cela vise à garantir que les informations soient mises à la disposition de tous les milieux intéressés de manière égale.
 
-**La discussion à ce sujet a lieu [ici]().**
+**La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/54).**
 
 
 ```mermaid
@@ -61,7 +61,7 @@ Würden in Zukunft zusätzliche Daten durch das E-Collecting-System erhoben, mü
 
 Bei den Ausprägungen 2 und 3 wird vorausgesetzt, dass die zusätzlich erhobenen Informationen auch veröffentlicht werden. Damit soll sichergestellt werden, dass die Informationen allen interessierten Kreisen gleichermassen zur Verfügung stehen.
 
-**Die Diskussion hiezu findet [hier]() statt.**
+**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/54) statt.**
 
 
 ```mermaid
