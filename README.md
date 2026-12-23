@@ -36,6 +36,7 @@ Avant que le développement proprement dit du système ne commence, une phase de
 
 Des « mock-ups » et des prototypes serviront de base à l’élaboration de la solution pendant la phase de conception. Ils serviront notamment de support à des discussions approfondies et à des clarifications avec les parties prenantes et les milieux intéressés.
 
+Vous trouverez plus d'informations sur la transition entre les phases dans le [document suivant](https://github.com/swiss/e-collecting/blob/main/docs/base-documents/information-transition-concept-phase.md?#f-0).
 
 ## <a name="f3-0">Les discussions en cours</a>
 
@@ -150,10 +151,12 @@ Bevor die eigentliche Systementwicklung beginnt, werden in einer neunmonatigen K
 
 Als Grundlage für die Erarbeitung der Lösung werden während der Konzeptphase Mock-ups und Prototypen dienen. Sie dienen namentlich auch als Grundlage für vertiefte Gespräche und Abklärungen mit den Anspruchsgruppen und interessierten Kreisen.
 
+Mehr Informationen zum Phasenübergang findet sich im [folgenden Dokument](https://github.com/swiss/e-collecting/blob/main/docs/base-documents/information-transition-concept-phase.md?#d-0).
+
 
 ## <a name="d3-0">Laufende Diskussionen</a>
 
-Die Bundeskanzlei hat zwischen Mai 2025 und Oktober 2026 insgesamt 15 Parameter zur Diskussuion veröffentlicht. Nur bei wenigen Parametern ist eine eindeutige Präferenz für eine spezifische Ausprägung erkennbar. Die verschiedenen Argumente machen Interessenskonflikte transparent, die miteinander abgewogen werden müssen. Die Zusammenfassungen der Diskussionen wurden [hier](https://github.com/swiss/e-collecting/blob/main/docs/summaries/second-summary-online-dialogue-parameters-1-13.md#d-0) veröffentlicht und sind abgeschlossen.
+Die Bundeskanzlei hat zwischen Mai 2025 und Oktober 2026 insgesamt 15 Parameter zur Diskussion veröffentlicht. Nur bei wenigen Parametern ist eine eindeutige Präferenz für eine spezifische Ausprägung erkennbar. Die verschiedenen Argumente machen Interessenskonflikte transparent, die miteinander abgewogen werden müssen. Die Zusammenfassungen der Diskussionen wurden [hier](https://github.com/swiss/e-collecting/blob/main/docs/summaries/second-summary-online-dialogue-parameters-1-13.md#d-0) veröffentlicht und sind abgeschlossen.
 
 Im September wurden auf der Dialog-Plattform mehrere neue Parameter vorgeschlagen. Wie an der sechsten Online-Veranstaltung angekündigt, werden diese von der Bundeskanzlei gesichtet, angepasst und schrittweise zur Diskussion publiziert. Wir laden Sie herzlich sich ein, sich an den laufenden Diskussionen aktiv zu beteiligen. 
 
