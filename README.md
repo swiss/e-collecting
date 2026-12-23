@@ -55,6 +55,8 @@ Paramètres en discussion :
 * [19 - Canal de signalement d’éventuelles irrégularités lors de la récolte de signatures dans le système de récolte électronique](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-19.md)
 * [20 - Évolution dans le temps de l'état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md)
 * [21 - Format de publication de l’état de la récolte](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md)
+* [22 - Collecte d’informations complémentaires sur les personnes apportant leur soutien](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-22.md)
+* [23 - Secret du vote et publication du nombre de déclarations de soutien](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-23.md) 
 
 Paramètres avec discussion clôturée :
 
@@ -166,6 +168,8 @@ Parameter in laufender Diskussion:
 * [19 - Meldekanal für mögliche Unregelmässigkeiten bei der Unterschriftensammlung im E-Collecting-System](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-19.md?#d-0)
 * [20 - Zeitlicher Verlauf des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-20.md?#d-0)
 * [21 - Format der Publikation des Sammelstands](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-21.md?#d-0)
+* [22 - Erhebung ergänzender Angaben zu unterstützenden Personen](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-22.md#d-0)
+* [23 - Stimmgeheimnis und Publikation der Zahl der Unterstützungsbekundungen](https://github.com/swiss/e-collecting/blob/main/docs/morphological-box/parameter-23.md#d-0) 
 
 Parameter mit abgeschlossener Diskussion:
 
