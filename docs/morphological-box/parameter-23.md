@@ -14,7 +14,7 @@ Afin de rendre plus difficile toute identification des personnes signataires ind
 
 Les thèmes abordés dans ce paramètre ont également été évoqués dans deux propositions de paramètres alternatives ([N-16 – Historisierung des Sammelstandes](https://github.com/swiss/e-collecting/issues/31) und [N-20 – Datenschutz und Aggregation von Transparenzdaten](https://github.com/swiss/e-collecting/issues/35)). La Chancellerie fédérale a adapté et complété la proposition relative à la présente publication.
 
-**La discussion à ce sujet a lieu [ici]().**
+**La discussion à ce sujet a lieu [ici](https://github.com/swiss/e-collecting/issues/55).**
 
 
 ```mermaid
@@ -69,7 +69,7 @@ Um mögliche Rückschlüsse auf einzelne unterstützende Personen zu erschweren,
 
 Die Themen in diesem Parameter wurden auch in zwei alternativen Parameter-Vorschlägen ([N-16 – Historisierung des Sammelstandes](https://github.com/swiss/e-collecting/issues/31) und [N-20 – Datenschutz und Aggregation von Transparenzdaten](https://github.com/swiss/e-collecting/issues/35)) angesprochen. Die Bundeskanzlei hat den Vorschlag für die vorliegende Veröffentlichung angepasst und ergänzt.
 
-**Die Diskussion hiezu findet [hier]() statt.**
+**Die Diskussion hiezu findet [hier](https://github.com/swiss/e-collecting/issues/55) statt.**
 
 
 ```mermaid
